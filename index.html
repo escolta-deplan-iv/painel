@@ -1,125 +1,23 @@
 <!DOCTYPE html>
-<html lang="pt-BR" class="fora">
+<html lang="pt-BR">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<meta name="referrer" content="no-referrer">
-<meta name="theme-color" content="#a08f63">
-<title>Acesso restrito</title>
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/rawline-webfont@5.2.0/latin-400.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/rawline-webfont@5.2.0/latin-700.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/rawline-webfont@5.2.0/latin-900.css">
-<style>
-:root{--color-fg:#000;--color-fg-muted:#373435;--color-border-line:#d9d2c1;--color-ok:#000;--color-bad:#ab2328;--cds-chart-axis:#373435}
-*{box-sizing:border-box}[hidden]{display:none!important}
-body{margin:0;background:#f1eee8;color:#000;font:400 17px/1.5 Rawline,Arial,sans-serif}
-:where(#login,#dash-root) :where(p,h1,h2,h3,ul){margin:0}
-:where(#login,#barra,#dash-root) :where(button,input,select){font:inherit}
-html:not(.fora) #login,html.fora #sistema{display:none}
-#login{min-height:100vh;background:#14110e;color:#f1eee8;color-scheme:dark}
-#login .lh{background:#a08f63;color:#14110e;text-align:center;padding:38px 20px 30px}
-#login h1{font-size:clamp(26px,6vw,46px);line-height:1.1;font-weight:900;text-transform:uppercase}
-#login .lh p{margin-top:6px;font-weight:700}
-#login .lf{height:16px;background:repeating-linear-gradient(118deg,#a08f63 0 26px,#000 26px 32px,#a08f63 32px 38px,#000 38px 78px)}
-#login form{width:min(430px,calc(100% - 32px));margin:42px auto 8px;display:grid;gap:16px}
-#login h2{font-size:24px;font-weight:700;color:#fff}
-#login .fd{display:flex;align-items:center;gap:10px;background:#241f1a;border:1.5px solid #8f7f5a;border-radius:10px;padding:0 10px 0 12px}
-#login .fd:focus-within{outline:3px solid #d9d2c1;outline-offset:2px}
-#login svg{width:22px;height:22px;flex:none;color:#a08f63;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-#login input{flex:1;min-width:0;background:none;border:0;outline:0;color:#f1eee8;min-height:56px;font-size:18px;padding:0}
-#login input::placeholder{color:#b3a998}
-#login input:-webkit-autofill{-webkit-text-fill-color:#f1eee8;transition:background-color 9999s}
-#ver{background:none;border:0;color:#d9d2c1;min-height:44px;min-width:60px;font-size:15px;font-weight:700;cursor:pointer}
-#entrar{background:#a08f63;border:0;color:#14110e;min-height:54px;padding:0 32px;border-radius:27px;font-size:18px;font-weight:700;cursor:pointer;justify-self:start}
-#entrar:disabled{opacity:.6}
-#login :focus-visible,#barra :focus-visible{outline:3px solid #d9d2c1;outline-offset:3px}
-#login .nt{background:#241f1a;border:1px solid #4a4034;border-radius:8px;padding:12px 14px;font-size:15px;line-height:1.4;color:#d9d2c1}
-#erro:not(:empty){background:#ab2328;color:#fff;font-weight:700;padding:12px 14px;border-radius:8px}
-#login .pe{max-width:430px;margin:18px auto 0;padding:0 20px 36px;text-align:center;font-size:14px;color:#b3a998}
-#fim{position:fixed;inset:0 0 auto;z-index:50;background:#ab2328;color:#fff;font-weight:700;text-align:center;padding:14px;margin:0}
-#barra{background:#000;color:#fff;border-top:1px solid #373435;padding:14px 16px;display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
-#barra button{min-height:46px;border:2px solid #a08f63;background:none;color:#fff;border-radius:8px;padding:6px 20px;font-weight:700;cursor:pointer}
-#aviso{max-width:720px;margin:0 auto;padding:22px 20px;font-weight:700}
-</style>
+<title>Endereço novo</title>
+<style>body{margin:0;min-height:100vh;display:grid;place-content:center;gap:18px;padding:20px;text-align:center;background:#14110e;color:#f1eee8;font:400 18px/1.5 Arial,sans-serif}h1,p{margin:0}a{color:#14110e;background:#a08f63;font-weight:700;padding:14px 28px;border-radius:27px;text-decoration:none;justify-self:center}</style>
 </head>
 <body>
-<p id="fim" role="alert" hidden>Sua sessão vai encerrar por falta de uso. Toque na tela para continuar.</p>
-<section id="login">
-<div class="lh"><h1>Acesso restrito</h1><p>Painel de uso interno</p></div><div class="lf"></div>
-<form id="form" novalidate><h2>Entrar no sistema</h2>
-<div class="fd"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v1"/></svg><input id="usuario" type="text" placeholder="Usuário" aria-label="Usuário" spellcheck="false" autocomplete="username" autocapitalize="none"></div>
-<div class="fd"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><input id="senha" type="password" placeholder="Senha" aria-label="Senha" autocomplete="current-password"><button type="button" id="ver" aria-pressed="false" aria-controls="senha">Ver</button></div>
-<p class="nt"><b>Use a senha deste painel.</b> Não digite aqui a senha da intranet nem de outro sistema.</p>
-<p id="erro" role="alert"></p>
-<button id="entrar" type="submit">Entrar</button></form>
-<p class="pe">Página particular. Não é um canal oficial.</p>
-</section>
-<div id="sistema"><p id="aviso" role="status">Carregando o painel.</p><div id="dash-root"></div>
-<div id="barra"><button type="button" id="atualizar">Enviar dados do mês</button><button type="button" id="sair">Sair</button><input id="arquivo" type="file" accept=".json,application/json" hidden></div></div>
+<h1>Este painel mudou de endereço</h1>
+<p>Você será levado para o endereço novo.</p>
+<a href="https://setor-castelo.github.io/">Ir para o endereço novo</a>
 <script src="config.js"></script>
 <script src="https://www.gstatic.com/firebasejs/12.19.0/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/12.19.0/firebase-auth-compat.js"></script>
-<script src="https://www.gstatic.com/firebasejs/12.19.0/firebase-firestore-compat.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
 <script>
-(()=>{
-const e=i=>document.getElementById(i),raiz=document.documentElement,erro=t=>{e('erro').textContent=t},aviso=t=>{e('aviso').textContent=t;e('aviso').hidden=!t};
-const LIMITE=15*6e4,CHAVE='uso-painel';
-const usou=()=>{try{localStorage.setItem(CHAVE,Date.now())}catch{}},parado=()=>{try{return Date.now()-(+localStorage.getItem(CHAVE)||0)}catch{return 0}};
-const ERROS={'auth/invalid-email':'Confira o usuário. Não use espaço nem acento.','auth/too-many-requests':'Muitas tentativas. Espere alguns minutos e tente de novo.','auth/network-request-failed':'Sem conexão. Verifique a internet.','auth/user-disabled':'Este login foi desativado.'};
-const email=u=>u.includes('@')?u:u.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f\s]/g,'')+'@setor.example.com';
-e('ver').addEventListener('click',()=>{const v=e('senha').type==='password';e('senha').type=v?'text':'password';e('ver').textContent=v?'Ocultar':'Ver';e('ver').setAttribute('aria-pressed',v)});
-const C=window.CONFIG_FIREBASE;
-if(!window.firebase||!C){erro('Não consegui carregar o sistema. Verifique a internet e recarregue a página.');return}
-if(Object.values(C).some(v=>!v||v==='COLE_AQUI')){erro('Falta colar os dados do Firebase no arquivo config.js.');e('entrar').disabled=true;return}
-firebase.initializeApp(C);const A=firebase.auth(),B=firebase.firestore();A.languageCode='pt-BR';
-let dentro=false,primeira=true;
-try{if(sessionStorage.getItem('fim')){sessionStorage.removeItem('fim');erro('Sessão encerrada por falta de uso. Entre de novo.')}}catch{}
-A.onAuthStateChanged(u=>{const volta=primeira;primeira=false;
- if(!u){if(dentro)location.reload();else raiz.classList.add('fora');return}
- if(volta&&parado()>=LIMITE){erro('Sessão encerrada por falta de uso. Entre de novo.');A.signOut();return}
- usou();dentro=true;raiz.classList.remove('fora');abrirPainel()});
-e('form').addEventListener('submit',async v=>{v.preventDefault();const u=e('usuario').value.trim(),s=e('senha').value;if(!u||!s)return erro('Preencha usuário e senha.');erro('');e('entrar').disabled=true;
- try{usou();await A.signInWithEmailAndPassword(email(u),s);e('senha').value=''}catch(x){erro(ERROS[x&&x.code]||'Usuário ou senha incorretos.')}e('entrar').disabled=false});
-const sair=()=>{raiz.classList.add('fora');e('dash-root').replaceChildren();A.signOut()};
-e('sair').addEventListener('click',sair);
-const vigia=()=>{if(!dentro)return;const p=parado();e('fim').hidden=p<LIMITE-3e4;if(p>=LIMITE){dentro=true;try{sessionStorage.setItem('fim',1)}catch{}sair()}};
-setInterval(vigia,2000);document.addEventListener('visibilitychange',vigia);let ult=0;
-for(const k of ['pointerdown','keydown','wheel','touchmove'])addEventListener(k,()=>{if(dentro&&parado()<LIMITE&&Date.now()-ult>1000){ult=Date.now();usou();e('fim').hidden=true}},{passive:true,capture:true});
-const doc=n=>B.collection('painel').doc(n);
-async function abrirPainel(){aviso('Carregando o painel.');
- try{const [p,d]=await Promise.all([doc('pagina').get(),doc('dados').get()]);
-  if(!p.exists||!d.exists){aviso('O painel ainda está vazio. Toque em “Enviar dados do mês” e escolha o arquivo dados-painel.json.');return}
-  const pg=JSON.parse(p.data().json);monta(pg,JSON.parse(d.data().json));aviso('');icone(pg)}
- catch(x){aviso(x&&x.code==='permission-denied'?'Este usuário não tem permissão no banco. Confira as regras do Firestore.':'Não consegui carregar o painel. Verifique a internet e recarregue a página.')}}
-function monta(pg,dados){const calc={},des={},ouv=[],nada={status:'missing',data:[]};
- const D=window.dash={colors:['#a08f63','#000'],loader(){},refresh(){},params:()=>({}),setParams(){},resetParams(){},
-  data(i){if(dados[i])return{status:'ok',data:dados[i]};const c=calc[i];if(!c)return nada;const en=c.inputs.map(D.data);return en.every(x=>x.status==='ok')?{status:'ok',data:c.fn(...en.map(x=>x.data))}:nada},
-  calc(i,o){calc[i]=o},onData(f){ouv.push(f);f()},setLink(id){history.replaceState(null,'','#'+id)},
-  draw(n,f){if(f)des[n]=f;const g=des[n];if(!g)return;document.querySelectorAll(`#dash-root [data-draw="${n}"]`).forEach(el=>{if(el.closest('[hidden]'))return;
-   if(typeof g==='function')return g(el);if(!el._d){el.textContent='';el._d={v:g.mount(el)}}else if(g.update)g.update(el,el._d.v)})}};
- const tudo=()=>{ouv.forEach(f=>f());Object.keys(des).forEach(n=>D.draw(n))};
- e('dash-root').innerHTML=pg.html;new Function('dash','d3',pg.js)(D,d3);tudo();
- const base=dados.vistos_cv||[];
- doc('alertas').onSnapshot(x=>{if(x.exists){Object.assign(dados,JSON.parse(x.data().json));tudo()}},()=>{});
- doc('vistos').onSnapshot(x=>{dados.vistos_cv=[...base,...Object.keys(x.data()||{}).map(id=>({id}))];tudo()},()=>{});
- setInterval(tudo,6e4);
- D.marcar=k=>doc('vistos').set({[k]:new Date().toISOString()},{merge:true});
- new MutationObserver(m=>{if(m.some(x=>x.target.classList.contains('sc-painel')))tudo()}).observe(e('dash-root'),{subtree:true,attributes:true,attributeFilter:['hidden']});
- let w=innerWidth,tm;addEventListener('resize',()=>{if(innerWidth===w)return;w=innerWidth;clearTimeout(tm);tm=setTimeout(tudo,150)});
- document.title=pg.titulo}
-function icone(pg){try{const u=location.origin+location.pathname,m={name:pg.titulo,short_name:pg.curto,start_url:u,scope:u,display:'standalone',background_color:'#000000',theme_color:'#a08f63',lang:'pt-BR',icons:[{src:pg.icone192,sizes:'192x192',type:'image/png'},{src:pg.icone512,sizes:'512x512',type:'image/png'}]};
- for(const [r,h] of [['manifest',URL.createObjectURL(new Blob([JSON.stringify(m)],{type:'application/manifest+json'}))],['icon',pg.icone192],['apple-touch-icon',pg.icone192]]){const l=document.createElement('link');l.rel=r;l.href=h;document.head.append(l)}}catch{}}
-e('atualizar').addEventListener('click',()=>e('arquivo').click());
-e('arquivo').addEventListener('change',async v=>{const f=v.target.files[0];v.target.value='';if(!f)return;let j;
- try{j=JSON.parse(await f.text())}catch{}
- if(!j||j.tipo!=='painel-mensal'||!j.partes||!j.partes.pagina||!j.partes.dados){aviso('Este não é o arquivo do painel. Escolha o dados-painel.json. Nada foi alterado.');scrollTo(0,0);return}
- aviso('Enviando os dados.');scrollTo(0,0);
- try{const b=B.batch();for(const n of ['pagina','dados'])b.set(doc(n),{json:JSON.stringify(j.partes[n]),em:new Date().toISOString()});await b.commit();location.reload()}
- catch(x){aviso(x&&x.code==='permission-denied'?'O banco recusou o envio. Confira as regras do Firestore. Nada foi alterado.':'Não consegui enviar. Verifique a internet e tente de novo.')}});
-if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
-})();
+const ir=()=>location.replace('https://setor-castelo.github.io/');
+setTimeout(ir,4000);
+try{firebase.initializeApp(window.CONFIG_FIREBASE);firebase.auth().signOut().then(()=>setTimeout(ir,1500),()=>{})}catch(e){}
 </script>
 </body>
 </html>
