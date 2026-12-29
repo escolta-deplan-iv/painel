@@ -101,6 +101,11 @@ function monta(pg,dados){const calc={},des={},ouv=[],nada={status:'missing',data
    if(typeof g==='function')return g(el);if(!el._d){el.textContent='';el._d={v:g.mount(el)}}else if(g.update)g.update(el,el._d.v)})}};
  const tudo=()=>{ouv.forEach(f=>f());Object.keys(des).forEach(n=>D.draw(n))};
  e('dash-root').innerHTML=pg.html;new Function('dash','d3',pg.js)(D,d3);tudo();
+ const base=dados.vistos_cv||[];
+ doc('alertas').onSnapshot(x=>{if(x.exists){Object.assign(dados,JSON.parse(x.data().json));tudo()}},()=>{});
+ doc('vistos').onSnapshot(x=>{dados.vistos_cv=[...base,...Object.keys(x.data()||{}).map(id=>({id}))];tudo()},()=>{});
+ setInterval(tudo,6e4);
+ D.marcar=k=>doc('vistos').set({[k]:new Date().toISOString()},{merge:true});
  new MutationObserver(m=>{if(m.some(x=>x.target.classList.contains('sc-painel')))tudo()}).observe(e('dash-root'),{subtree:true,attributes:true,attributeFilter:['hidden']});
  let w=innerWidth,tm;addEventListener('resize',()=>{if(innerWidth===w)return;w=innerWidth;clearTimeout(tm);tm=setTimeout(tudo,150)});
  document.title=pg.titulo}
